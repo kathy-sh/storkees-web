@@ -36,6 +36,27 @@
   <link rel="icon" type="image/png" href="favicon.png"/>
 
   <title>Storkees</title>
+  <script>
+    // From the first Sunday of Advent to 6 January, the same days as
+    // ChristmasSeason.isSeason (lib/theme/season_look.dart, a test keeps
+    // them the same).
+    function storkeesChristmas(now) {
+      var year = now.getFullYear();
+      var month = now.getMonth();
+      var day = now.getDate();
+      if (month === 0) return day <= 6;
+      var christmas = new Date(year, 11, 25);
+      var back = christmas.getDay() === 0 ? 7 : christmas.getDay();
+      var firstAdvent = new Date(year, 11, 25 - back - 21);
+      return new Date(year, month, day) >= firstAdvent;
+    }
+    if (storkeesChristmas(new Date())) {
+      document.documentElement.classList.add('christmas');
+      document
+        .querySelector('meta[name="theme-color"]')
+        .setAttribute('content', '#08234F');
+    }
+  </script>
   <link rel="manifest" href="manifest.json">
 
   <style>
@@ -67,6 +88,18 @@
     #splash.hidden {
       opacity: 0;
       pointer-events: none;
+    }
+    /* At Christmas (Kateřina 29. 11. 2026, the script below) the page
+       starts on the night of the Christmas menu with the white book, so
+       the splash animation starts right in the night (the web build is
+       Christmas by the date, ChristmasSeason.builtForChristmas). */
+    html.christmas,
+    html.christmas body,
+    html.christmas #splash {
+      background-color: #08234F;
+    }
+    html.christmas #splash img {
+      filter: brightness(0) invert(1);
     }
     /* Measures the safe area of the screen (iPhone notch, home indicator). */
     #safe-area-probe {
