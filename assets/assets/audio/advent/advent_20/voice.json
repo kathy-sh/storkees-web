@@ -1,0 +1,147 @@
+{
+  "page": "advent_20",
+  "lines": [
+    {
+      "text": "Svíčka Láska",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "01_tale_man.mp3",
+          "request": "{\"text\":\"Svíčka Láska\",\"tts\":\"[warmly] Svíčka Láska[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.717,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Svíčka",
+              "start": 0.762,
+              "end": 1.322
+            },
+            {
+              "word": "Láska",
+              "start": 1.402,
+              "end": 2.042
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Čtvrtá adventní svíčka se jmenuje Láska. Její plamen je malý a křehký. Potřebuje klidné ruce a pomalé kroky. Nes ho opatrně.",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "02_tale_man.mp3",
+          "request": "{\"text\":\"Čtvrtá adventní svíčka se jmenuje Láska. Její plamen je malý a křehký. Potřebuje klidné ruce a pomalé kroky. Nes ho opatrně.\",\"tts\":\"[warmly] Čtvrtá adventní svíčka se jmenuje Láska. [gently] Její plamen je malý a křehký. [gently] Potřebuje klidné ruce a pomalé kroky. [gently] Nes ho opatrně.[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 11.468,
+          "words": [
+            {
+              "word": "Čtvrtá",
+              "start": 0.08,
+              "end": 0.48
+            },
+            {
+              "word": "adventní",
+              "start": 0.64,
+              "end": 1.2
+            },
+            {
+              "word": "svíčka",
+              "start": 1.28,
+              "end": 1.76
+            },
+            {
+              "word": "se",
+              "start": 1.84,
+              "end": 1.92
+            },
+            {
+              "word": "jmenuje",
+              "start": 1.96,
+              "end": 2.4
+            },
+            {
+              "word": "Láska.",
+              "start": 2.48,
+              "end": 2.96
+            },
+            {
+              "word": "Její",
+              "start": 3.68,
+              "end": 3.92
+            },
+            {
+              "word": "plamen",
+              "start": 4.0,
+              "end": 4.32
+            },
+            {
+              "word": "je",
+              "start": 4.4,
+              "end": 4.56
+            },
+            {
+              "word": "malý",
+              "start": 4.68,
+              "end": 5.12
+            },
+            {
+              "word": "a",
+              "start": 5.16,
+              "end": 5.2
+            },
+            {
+              "word": "křehký.",
+              "start": 5.28,
+              "end": 5.92
+            },
+            {
+              "word": "Potřebuje",
+              "start": 6.613,
+              "end": 7.04
+            },
+            {
+              "word": "klidné",
+              "start": 7.12,
+              "end": 7.52
+            },
+            {
+              "word": "ruce",
+              "start": 7.64,
+              "end": 8.24
+            },
+            {
+              "word": "a",
+              "start": 8.28,
+              "end": 8.32
+            },
+            {
+              "word": "pomalé",
+              "start": 8.48,
+              "end": 8.96
+            },
+            {
+              "word": "kroky.",
+              "start": 9.0,
+              "end": 9.36
+            },
+            {
+              "word": "Nes",
+              "start": 10.0,
+              "end": 10.16
+            },
+            {
+              "word": "ho",
+              "start": 10.24,
+              "end": 10.32
+            },
+            {
+              "word": "opatrně.",
+              "start": 10.4,
+              "end": 10.96
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

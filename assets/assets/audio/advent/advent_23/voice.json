@@ -1,0 +1,137 @@
+{
+  "page": "advent_23",
+  "lines": [
+    {
+      "text": "Anděl",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "01_tale_woman.mp3",
+          "request": "{\"text\":\"Anděl\",\"tts\":\"[warmly] Anděl[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.247,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Anděl",
+              "start": 0.842,
+              "end": 1.482
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Na obloze se anděl chystá zvěstovat radostnou zprávu. Jenže jeho zářivá hvězda se rozsypala na malé kousíčky, které se schovaly.",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "02_tale_woman.mp3",
+          "request": "{\"text\":\"Na obloze se anděl chystá zvěstovat radostnou zprávu. Jenže jeho zářivá hvězda se rozsypala na malé kousíčky, které se schovaly.\",\"tts\":\"[excited] Na obloze se anděl chystá zvěstovat radostnou zprávu. [concerned] Jenže jeho zářivá hvězda se rozsypala na malé kousíčky, které se schovaly.[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 9.953,
+          "words": [
+            {
+              "word": "Na",
+              "start": 0.16,
+              "end": 0.32
+            },
+            {
+              "word": "obloze",
+              "start": 0.4,
+              "end": 0.72
+            },
+            {
+              "word": "se",
+              "start": 0.8,
+              "end": 0.96
+            },
+            {
+              "word": "anděl",
+              "start": 1.04,
+              "end": 1.36
+            },
+            {
+              "word": "chystá",
+              "start": 1.4,
+              "end": 1.76
+            },
+            {
+              "word": "zvěstovat",
+              "start": 1.8,
+              "end": 2.32
+            },
+            {
+              "word": "radostnou",
+              "start": 2.4,
+              "end": 2.96
+            },
+            {
+              "word": "zprávu.",
+              "start": 3.04,
+              "end": 3.6
+            },
+            {
+              "word": "Jenže",
+              "start": 4.32,
+              "end": 4.64
+            },
+            {
+              "word": "jeho",
+              "start": 4.68,
+              "end": 4.88
+            },
+            {
+              "word": "zářivá",
+              "start": 4.96,
+              "end": 5.44
+            },
+            {
+              "word": "hvězda",
+              "start": 5.52,
+              "end": 5.84
+            },
+            {
+              "word": "se",
+              "start": 5.92,
+              "end": 6.08
+            },
+            {
+              "word": "rozsypala",
+              "start": 6.16,
+              "end": 6.64
+            },
+            {
+              "word": "na",
+              "start": 6.72,
+              "end": 6.8
+            },
+            {
+              "word": "malé",
+              "start": 6.88,
+              "end": 7.12
+            },
+            {
+              "word": "kousíčky,",
+              "start": 7.2,
+              "end": 7.84
+            },
+            {
+              "word": "které",
+              "start": 8.36,
+              "end": 8.64
+            },
+            {
+              "word": "se",
+              "start": 8.72,
+              "end": 8.8
+            },
+            {
+              "word": "schovaly.",
+              "start": 8.84,
+              "end": 9.44
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

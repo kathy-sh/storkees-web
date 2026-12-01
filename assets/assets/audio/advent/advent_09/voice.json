@@ -1,0 +1,142 @@
+{
+  "page": "advent_09",
+  "lines": [
+    {
+      "text": "Hrnčíř",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "01_tale_woman.mp3",
+          "request": "{\"text\":\"Hrnčíř\",\"tts\":\"[warmly] Hrnčíř[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.09,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Hrnčíř",
+              "start": 0.762,
+              "end": 1.642
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Hrnčíři se rozbil oblíbený džbán. V dílně už se ale točí hrnčířský kruh a hlína čeká, až dostane ten správný tvar.",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "02_tale_woman.mp3",
+          "request": "{\"text\":\"Hrnčíři se rozbil oblíbený džbán. V dílně už se ale točí hrnčířský kruh a hlína čeká, až dostane ten správný tvar.\",\"tts\":\"[concerned] Hrnčíři se rozbil oblíbený džbán. [cheerfully] V dílně už se ale točí hrnčířský kruh a hlína čeká, až dostane ten správný tvar.[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 9.561,
+          "words": [
+            {
+              "word": "Hrnčíři",
+              "start": 0.08,
+              "end": 0.76
+            },
+            {
+              "word": "se",
+              "start": 0.8,
+              "end": 0.88
+            },
+            {
+              "word": "rozbil",
+              "start": 0.96,
+              "end": 1.36
+            },
+            {
+              "word": "oblíbený",
+              "start": 1.44,
+              "end": 2.0
+            },
+            {
+              "word": "džbán.",
+              "start": 2.08,
+              "end": 2.56
+            },
+            {
+              "word": "V",
+              "start": 3.2,
+              "end": 3.24
+            },
+            {
+              "word": "dílně",
+              "start": 3.28,
+              "end": 3.68
+            },
+            {
+              "word": "už",
+              "start": 3.76,
+              "end": 3.84
+            },
+            {
+              "word": "se",
+              "start": 3.92,
+              "end": 4.0
+            },
+            {
+              "word": "ale",
+              "start": 4.08,
+              "end": 4.24
+            },
+            {
+              "word": "točí",
+              "start": 4.32,
+              "end": 4.56
+            },
+            {
+              "word": "hrnčířský",
+              "start": 4.64,
+              "end": 5.36
+            },
+            {
+              "word": "kruh",
+              "start": 5.52,
+              "end": 6.08
+            },
+            {
+              "word": "a",
+              "start": 6.16,
+              "end": 6.24
+            },
+            {
+              "word": "hlína",
+              "start": 6.32,
+              "end": 6.64
+            },
+            {
+              "word": "čeká,",
+              "start": 6.72,
+              "end": 7.2
+            },
+            {
+              "word": "až",
+              "start": 7.307,
+              "end": 7.44
+            },
+            {
+              "word": "dostane",
+              "start": 7.48,
+              "end": 7.92
+            },
+            {
+              "word": "ten",
+              "start": 8.04,
+              "end": 8.16
+            },
+            {
+              "word": "správný",
+              "start": 8.32,
+              "end": 8.76
+            },
+            {
+              "word": "tvar.",
+              "start": 8.8,
+              "end": 9.12
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

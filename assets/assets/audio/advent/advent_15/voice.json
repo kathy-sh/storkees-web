@@ -1,0 +1,167 @@
+{
+  "page": "advent_15",
+  "lines": [
+    {
+      "text": "Košíkář",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "01_tale_woman.mp3",
+          "request": "{\"text\":\"Košíkář\",\"tts\":\"[warmly] Košíkář[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.09,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Košíkář",
+              "start": 0.602,
+              "end": 1.562
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Košíkář plete nový košík z proutí. Každý proutek má svou cestu. Aby košík pevně držel pohromadě, musí proutek vést střídavě nad jedním kolíkem a pod dalším.",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "02_tale_woman.mp3",
+          "request": "{\"text\":\"Košíkář plete nový košík z proutí. Každý proutek má svou cestu. Aby košík pevně držel pohromadě, musí proutek vést střídavě nad jedním kolíkem a pod dalším.\",\"tts\":\"[warmly] Košíkář plete nový košík z proutí. [curious] Každý proutek má svou cestu. [thoughtfully] Aby košík pevně držel pohromadě, musí proutek vést střídavě nad jedním kolíkem a pod dalším.[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 13.322,
+          "words": [
+            {
+              "word": "Košíkář",
+              "start": 0.08,
+              "end": 0.8
+            },
+            {
+              "word": "plete",
+              "start": 0.96,
+              "end": 1.12
+            },
+            {
+              "word": "nový",
+              "start": 1.2,
+              "end": 1.52
+            },
+            {
+              "word": "košík",
+              "start": 1.6,
+              "end": 1.92
+            },
+            {
+              "word": "z",
+              "start": 1.96,
+              "end": 2.0
+            },
+            {
+              "word": "proutí.",
+              "start": 2.08,
+              "end": 2.64
+            },
+            {
+              "word": "Každý",
+              "start": 3.328,
+              "end": 3.6
+            },
+            {
+              "word": "proutek",
+              "start": 3.68,
+              "end": 4.16
+            },
+            {
+              "word": "má",
+              "start": 4.24,
+              "end": 4.4
+            },
+            {
+              "word": "svou",
+              "start": 4.48,
+              "end": 4.72
+            },
+            {
+              "word": "cestu.",
+              "start": 4.92,
+              "end": 5.2
+            },
+            {
+              "word": "Aby",
+              "start": 5.907,
+              "end": 6.08
+            },
+            {
+              "word": "košík",
+              "start": 6.16,
+              "end": 6.56
+            },
+            {
+              "word": "pevně",
+              "start": 6.64,
+              "end": 6.96
+            },
+            {
+              "word": "držel",
+              "start": 7.04,
+              "end": 7.36
+            },
+            {
+              "word": "pohromadě,",
+              "start": 7.44,
+              "end": 8.08
+            },
+            {
+              "word": "musí",
+              "start": 8.68,
+              "end": 8.96
+            },
+            {
+              "word": "proutek",
+              "start": 9.0,
+              "end": 9.36
+            },
+            {
+              "word": "vést",
+              "start": 9.48,
+              "end": 9.76
+            },
+            {
+              "word": "střídavě",
+              "start": 9.84,
+              "end": 10.4
+            },
+            {
+              "word": "nad",
+              "start": 10.48,
+              "end": 10.72
+            },
+            {
+              "word": "jedním",
+              "start": 10.773,
+              "end": 11.08
+            },
+            {
+              "word": "kolíkem",
+              "start": 11.12,
+              "end": 11.76
+            },
+            {
+              "word": "a",
+              "start": 12.0,
+              "end": 12.08
+            },
+            {
+              "word": "pod",
+              "start": 12.16,
+              "end": 12.32
+            },
+            {
+              "word": "dalším.",
+              "start": 12.4,
+              "end": 13.04
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

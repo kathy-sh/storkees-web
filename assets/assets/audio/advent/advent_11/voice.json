@@ -1,0 +1,162 @@
+{
+  "page": "advent_11",
+  "lines": [
+    {
+      "text": "Svíčkař",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "01_tale_woman.mp3",
+          "request": "{\"text\":\"Svíčkař\",\"tts\":\"[warmly] Svíčkař[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.247,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Svíčkař",
+              "start": 0.682,
+              "end": 1.482
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Ve včelíně voní vosk. Svíčkař ho opatrně nalévá do forem a chystá svíčky pro dlouhé zimní večery. Každá z nich ale má být jinak vysoká.",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "02_tale_woman.mp3",
+          "request": "{\"text\":\"Ve včelíně voní vosk. Svíčkař ho opatrně nalévá do forem a chystá svíčky pro dlouhé zimní večery. Každá z nich ale má být jinak vysoká.\",\"tts\":\"[warmly] Ve včelíně voní vosk. [gently] Svíčkař ho opatrně nalévá do forem a chystá svíčky pro dlouhé zimní večery. [curious] Každá z nich ale má být jinak vysoká.[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 12.278,
+          "words": [
+            {
+              "word": "Ve",
+              "start": 0.16,
+              "end": 0.32
+            },
+            {
+              "word": "včelíně",
+              "start": 0.4,
+              "end": 0.96
+            },
+            {
+              "word": "voní",
+              "start": 1.04,
+              "end": 1.36
+            },
+            {
+              "word": "vosk.",
+              "start": 1.44,
+              "end": 2.0
+            },
+            {
+              "word": "Svíčkař",
+              "start": 2.72,
+              "end": 3.28
+            },
+            {
+              "word": "ho",
+              "start": 3.4,
+              "end": 3.52
+            },
+            {
+              "word": "opatrně",
+              "start": 3.6,
+              "end": 4.08
+            },
+            {
+              "word": "nalévá",
+              "start": 4.2,
+              "end": 4.56
+            },
+            {
+              "word": "do",
+              "start": 4.64,
+              "end": 4.72
+            },
+            {
+              "word": "forem",
+              "start": 4.8,
+              "end": 5.2
+            },
+            {
+              "word": "a",
+              "start": 5.6,
+              "end": 5.68
+            },
+            {
+              "word": "chystá",
+              "start": 5.76,
+              "end": 6.16
+            },
+            {
+              "word": "svíčky",
+              "start": 6.24,
+              "end": 6.72
+            },
+            {
+              "word": "pro",
+              "start": 6.8,
+              "end": 6.96
+            },
+            {
+              "word": "dlouhé",
+              "start": 7.08,
+              "end": 7.68
+            },
+            {
+              "word": "zimní",
+              "start": 7.76,
+              "end": 8.16
+            },
+            {
+              "word": "večery.",
+              "start": 8.24,
+              "end": 8.64
+            },
+            {
+              "word": "Každá",
+              "start": 9.328,
+              "end": 9.6
+            },
+            {
+              "word": "z",
+              "start": 9.68,
+              "end": 9.76
+            },
+            {
+              "word": "nich",
+              "start": 9.8,
+              "end": 10.08
+            },
+            {
+              "word": "ale",
+              "start": 10.16,
+              "end": 10.32
+            },
+            {
+              "word": "má",
+              "start": 10.4,
+              "end": 10.56
+            },
+            {
+              "word": "být",
+              "start": 10.6,
+              "end": 10.88
+            },
+            {
+              "word": "jinak",
+              "start": 10.96,
+              "end": 11.28
+            },
+            {
+              "word": "vysoká.",
+              "start": 11.32,
+              "end": 11.92
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "page": "advent_19",
+  "lines": [
+    {
+      "text": "Řezbář",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "01_tale_woman.mp3",
+          "request": "{\"text\":\"Řezbář\",\"tts\":\"[warmly] Řezbář[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.011,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Řezbář",
+              "start": 0.762,
+              "end": 1.482
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "V řezbářově dílně voní čerstvé dřevo. Do betléma zbývá dokončit už jen poslední figurku, ale řezbář zatím vyřezal jen její polovinu.",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "02_tale_woman.mp3",
+          "request": "{\"text\":\"V řezbářově dílně voní čerstvé dřevo. Do betléma zbývá dokončit už jen poslední figurku, ale řezbář zatím vyřezal jen její polovinu.\",\"tts\":\"[warmly] V řezbářově dílně voní čerstvé dřevo. [curious] Do betléma zbývá dokončit už jen poslední figurku, ale řezbář zatím vyřezal jen její polovinu.[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 10.998,
+          "words": [
+            {
+              "word": "V",
+              "start": 0.16,
+              "end": 0.2
+            },
+            {
+              "word": "řezbářově",
+              "start": 0.24,
+              "end": 0.96
+            },
+            {
+              "word": "dílně",
+              "start": 1.04,
+              "end": 1.52
+            },
+            {
+              "word": "voní",
+              "start": 1.64,
+              "end": 1.92
+            },
+            {
+              "word": "čerstvé",
+              "start": 2.0,
+              "end": 2.56
+            },
+            {
+              "word": "dřevo.",
+              "start": 2.6,
+              "end": 2.96
+            },
+            {
+              "word": "Do",
+              "start": 3.92,
+              "end": 4.0
+            },
+            {
+              "word": "betléma",
+              "start": 4.08,
+              "end": 4.48
+            },
+            {
+              "word": "zbývá",
+              "start": 4.56,
+              "end": 4.88
+            },
+            {
+              "word": "dokončit",
+              "start": 4.96,
+              "end": 5.44
+            },
+            {
+              "word": "už",
+              "start": 5.52,
+              "end": 5.64
+            },
+            {
+              "word": "jen",
+              "start": 5.68,
+              "end": 5.92
+            },
+            {
+              "word": "poslední",
+              "start": 6.04,
+              "end": 6.4
+            },
+            {
+              "word": "figurku,",
+              "start": 6.56,
+              "end": 7.04
+            },
+            {
+              "word": "ale",
+              "start": 7.68,
+              "end": 7.92
+            },
+            {
+              "word": "řezbář",
+              "start": 7.96,
+              "end": 8.64
+            },
+            {
+              "word": "zatím",
+              "start": 8.68,
+              "end": 9.04
+            },
+            {
+              "word": "vyřezal",
+              "start": 9.12,
+              "end": 9.52
+            },
+            {
+              "word": "jen",
+              "start": 9.64,
+              "end": 9.76
+            },
+            {
+              "word": "její",
+              "start": 9.84,
+              "end": 10.08
+            },
+            {
+              "word": "polovinu.",
+              "start": 10.16,
+              "end": 10.64
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

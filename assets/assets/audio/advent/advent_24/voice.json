@@ -1,0 +1,137 @@
+{
+  "page": "advent_24",
+  "lines": [
+    {
+      "text": "Štědrý den",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "01_tale_man.mp3",
+          "request": "{\"text\":\"Štědrý den\",\"tts\":\"[warmly] Štědrý den[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.325,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Štědrý",
+              "start": 0.682,
+              "end": 1.082
+            },
+            {
+              "word": "den",
+              "start": 1.162,
+              "end": 1.562
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Je Štědrý večer. Ke chlévu se scházejí všechny figurky a každá něco přináší. Zbývá už jen rozsvítit poslední světýlko.",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "02_tale_man.mp3",
+          "request": "{\"text\":\"Je Štědrý večer. Ke chlévu se scházejí všechny figurky a každá něco přináší. Zbývá už jen rozsvítit poslední světýlko.\",\"tts\":\"[excited] Je Štědrý večer. [warmly] Ke chlévu se scházejí všechny figurky a každá něco přináší. [mysteriously] Zbývá už jen rozsvítit poslední světýlko.[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 10.762,
+          "words": [
+            {
+              "word": "Je",
+              "start": 0.08,
+              "end": 0.24
+            },
+            {
+              "word": "Štědrý",
+              "start": 0.28,
+              "end": 0.72
+            },
+            {
+              "word": "večer.",
+              "start": 0.84,
+              "end": 1.28
+            },
+            {
+              "word": "Ke",
+              "start": 1.897,
+              "end": 1.92
+            },
+            {
+              "word": "chlévu",
+              "start": 2.0,
+              "end": 2.32
+            },
+            {
+              "word": "se",
+              "start": 2.4,
+              "end": 2.48
+            },
+            {
+              "word": "scházejí",
+              "start": 2.56,
+              "end": 3.04
+            },
+            {
+              "word": "všechny",
+              "start": 3.12,
+              "end": 3.6
+            },
+            {
+              "word": "figurky",
+              "start": 3.68,
+              "end": 4.16
+            },
+            {
+              "word": "a",
+              "start": 4.48,
+              "end": 4.56
+            },
+            {
+              "word": "každá",
+              "start": 4.72,
+              "end": 5.12
+            },
+            {
+              "word": "něco",
+              "start": 5.2,
+              "end": 5.44
+            },
+            {
+              "word": "přináší.",
+              "start": 5.52,
+              "end": 6.16
+            },
+            {
+              "word": "Zbývá",
+              "start": 6.88,
+              "end": 7.36
+            },
+            {
+              "word": "už",
+              "start": 7.44,
+              "end": 7.6
+            },
+            {
+              "word": "jen",
+              "start": 7.72,
+              "end": 7.84
+            },
+            {
+              "word": "rozsvítit",
+              "start": 7.92,
+              "end": 8.72
+            },
+            {
+              "word": "poslední",
+              "start": 8.88,
+              "end": 9.44
+            },
+            {
+              "word": "světýlko.",
+              "start": 9.6,
+              "end": 10.32
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

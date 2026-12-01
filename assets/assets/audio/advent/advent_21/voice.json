@@ -1,0 +1,142 @@
+{
+  "page": "advent_21",
+  "lines": [
+    {
+      "text": "Vůl a oslík",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "01_tale_woman.mp3",
+          "request": "{\"text\":\"Vůl a oslík\",\"tts\":\"[warmly] Vůl a oslík[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.795,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Vůl",
+              "start": 0.842,
+              "end": 1.242
+            },
+            {
+              "word": "a",
+              "start": 1.402,
+              "end": 1.482
+            },
+            {
+              "word": "oslík",
+              "start": 1.642,
+              "end": 2.282
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Vůl a oslík už netrpělivě čekají u žlabu. Oba mají žízeň, ale vody nesmí být ani moc, ani málo.",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "02_tale_woman.mp3",
+          "request": "{\"text\":\"Vůl a oslík už netrpělivě čekají u žlabu. Oba mají žízeň, ale vody nesmí být ani moc, ani málo.\",\"tts\":\"[cheerfully] Vůl a oslík už netrpělivě čekají u žlabu. [curious] Oba mají žízeň, ale vody nesmí být ani moc, ani málo.[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 8.829,
+          "words": [
+            {
+              "word": "Vůl",
+              "start": 0.16,
+              "end": 0.48
+            },
+            {
+              "word": "a",
+              "start": 0.56,
+              "end": 0.64
+            },
+            {
+              "word": "oslík",
+              "start": 0.72,
+              "end": 1.28
+            },
+            {
+              "word": "už",
+              "start": 1.36,
+              "end": 1.6
+            },
+            {
+              "word": "netrpělivě",
+              "start": 1.68,
+              "end": 2.48
+            },
+            {
+              "word": "čekají",
+              "start": 2.52,
+              "end": 2.96
+            },
+            {
+              "word": "u",
+              "start": 3.04,
+              "end": 3.12
+            },
+            {
+              "word": "žlabu.",
+              "start": 3.16,
+              "end": 3.52
+            },
+            {
+              "word": "Oba",
+              "start": 4.288,
+              "end": 4.4
+            },
+            {
+              "word": "mají",
+              "start": 4.52,
+              "end": 4.72
+            },
+            {
+              "word": "žízeň,",
+              "start": 4.8,
+              "end": 5.36
+            },
+            {
+              "word": "ale",
+              "start": 5.6,
+              "end": 5.76
+            },
+            {
+              "word": "vody",
+              "start": 5.84,
+              "end": 6.08
+            },
+            {
+              "word": "nesmí",
+              "start": 6.2,
+              "end": 6.48
+            },
+            {
+              "word": "být",
+              "start": 6.52,
+              "end": 6.8
+            },
+            {
+              "word": "ani",
+              "start": 6.92,
+              "end": 7.04
+            },
+            {
+              "word": "moc,",
+              "start": 7.12,
+              "end": 7.44
+            },
+            {
+              "word": "ani",
+              "start": 7.8,
+              "end": 7.92
+            },
+            {
+              "word": "málo.",
+              "start": 8.0,
+              "end": 8.4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "page": "advent_18",
+  "lines": [
+    {
+      "text": "Dudák a muzikanti",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "01_tale_man.mp3",
+          "request": "{\"text\":\"Dudák a muzikanti\",\"tts\":\"[warmly] Dudák a muzikanti[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 3.109,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Dudák",
+              "start": 0.842,
+              "end": 1.402
+            },
+            {
+              "word": "a",
+              "start": 1.562,
+              "end": 1.642
+            },
+            {
+              "word": "muzikanti",
+              "start": 1.802,
+              "end": 2.602
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Na návsi už se muzikanti chystají zahrát vánoční koledu. Jen dudák marně hledá své noty. Na plot mezitím napadl sníh.",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "02_tale_man.mp3",
+          "request": "{\"text\":\"Na návsi už se muzikanti chystají zahrát vánoční koledu. Jen dudák marně hledá své noty. Na plot mezitím napadl sníh.\",\"tts\":\"[excited] Na návsi už se muzikanti chystají zahrát vánoční koledu. [concerned] Jen dudák marně hledá své noty. [mysteriously] Na plot mezitím napadl sníh.[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 10.371,
+          "words": [
+            {
+              "word": "Na",
+              "start": 0.08,
+              "end": 0.16
+            },
+            {
+              "word": "návsi",
+              "start": 0.24,
+              "end": 0.56
+            },
+            {
+              "word": "už",
+              "start": 0.64,
+              "end": 0.72
+            },
+            {
+              "word": "se",
+              "start": 0.8,
+              "end": 0.88
+            },
+            {
+              "word": "muzikanti",
+              "start": 0.96,
+              "end": 1.52
+            },
+            {
+              "word": "chystají",
+              "start": 1.56,
+              "end": 2.0
+            },
+            {
+              "word": "zahrát",
+              "start": 2.08,
+              "end": 2.48
+            },
+            {
+              "word": "vánoční",
+              "start": 2.56,
+              "end": 3.12
+            },
+            {
+              "word": "koledu.",
+              "start": 3.2,
+              "end": 3.6
+            },
+            {
+              "word": "Jen",
+              "start": 4.32,
+              "end": 4.56
+            },
+            {
+              "word": "dudák",
+              "start": 4.64,
+              "end": 5.12
+            },
+            {
+              "word": "marně",
+              "start": 5.2,
+              "end": 5.48
+            },
+            {
+              "word": "hledá",
+              "start": 5.52,
+              "end": 5.84
+            },
+            {
+              "word": "své",
+              "start": 5.92,
+              "end": 6.08
+            },
+            {
+              "word": "noty.",
+              "start": 6.16,
+              "end": 6.48
+            },
+            {
+              "word": "Na",
+              "start": 7.28,
+              "end": 7.36
+            },
+            {
+              "word": "plot",
+              "start": 7.44,
+              "end": 7.76
+            },
+            {
+              "word": "mezitím",
+              "start": 7.84,
+              "end": 8.32
+            },
+            {
+              "word": "napadl",
+              "start": 8.4,
+              "end": 8.84
+            },
+            {
+              "word": "sníh.",
+              "start": 8.96,
+              "end": 9.44
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Kde se asi jeho noty schovávají?",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "03_tale_man.mp3",
+          "request": "{\"text\":\"Kde se asi jeho noty schovávají?\",\"tts\":\"[curious] Kde se asi jeho noty schovávají?[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 3.082,
+          "words": [
+            {
+              "word": "Kde",
+              "start": 0.08,
+              "end": 0.32
+            },
+            {
+              "word": "se",
+              "start": 0.4,
+              "end": 0.56
+            },
+            {
+              "word": "asi",
+              "start": 0.72,
+              "end": 0.88
+            },
+            {
+              "word": "jeho",
+              "start": 0.92,
+              "end": 1.12
+            },
+            {
+              "word": "noty",
+              "start": 1.2,
+              "end": 1.44
+            },
+            {
+              "word": "schovávají?",
+              "start": 1.52,
+              "end": 2.32
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

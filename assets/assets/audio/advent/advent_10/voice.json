@@ -1,0 +1,127 @@
+{
+  "page": "advent_10",
+  "lines": [
+    {
+      "text": "Dráteník",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "01_tale_man.mp3",
+          "request": "{\"text\":\"Dráteník\",\"tts\":\"[warmly] Dráteník[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.482,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Dráteník",
+              "start": 0.762,
+              "end": 1.642
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dráteník dokáže spravit i rozbitý hrnec. Tentokrát ale musí vést drátek jedním tahem po každé čáře jen jednou.",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "02_tale_man.mp3",
+          "request": "{\"text\":\"Dráteník dokáže spravit i rozbitý hrnec. Tentokrát ale musí vést drátek jedním tahem po každé čáře jen jednou.\",\"tts\":\"[cheerfully] Dráteník dokáže spravit i rozbitý hrnec. [curious] Tentokrát ale musí vést drátek jedním tahem po každé čáře jen jednou.[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 9.326,
+          "words": [
+            {
+              "word": "Dráteník",
+              "start": 0.16,
+              "end": 0.8
+            },
+            {
+              "word": "dokáže",
+              "start": 0.84,
+              "end": 1.28
+            },
+            {
+              "word": "spravit",
+              "start": 1.4,
+              "end": 1.76
+            },
+            {
+              "word": "i",
+              "start": 1.84,
+              "end": 1.92
+            },
+            {
+              "word": "rozbitý",
+              "start": 2.0,
+              "end": 2.56
+            },
+            {
+              "word": "hrnec.",
+              "start": 2.64,
+              "end": 3.04
+            },
+            {
+              "word": "Tentokrát",
+              "start": 3.68,
+              "end": 4.32
+            },
+            {
+              "word": "ale",
+              "start": 4.4,
+              "end": 4.56
+            },
+            {
+              "word": "musí",
+              "start": 4.68,
+              "end": 4.88
+            },
+            {
+              "word": "vést",
+              "start": 5.0,
+              "end": 5.28
+            },
+            {
+              "word": "drátek",
+              "start": 5.36,
+              "end": 5.84
+            },
+            {
+              "word": "jedním",
+              "start": 5.92,
+              "end": 6.4
+            },
+            {
+              "word": "tahem",
+              "start": 6.48,
+              "end": 6.8
+            },
+            {
+              "word": "po",
+              "start": 6.96,
+              "end": 7.12
+            },
+            {
+              "word": "každé",
+              "start": 7.2,
+              "end": 7.52
+            },
+            {
+              "word": "čáře",
+              "start": 7.6,
+              "end": 8.0
+            },
+            {
+              "word": "jen",
+              "start": 8.16,
+              "end": 8.4
+            },
+            {
+              "word": "jednou.",
+              "start": 8.44,
+              "end": 8.96
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "page": "advent_14",
+  "lines": [
+    {
+      "text": "Švec",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "01_tale_man.mp3",
+          "request": "{\"text\":\"Švec\",\"tts\":\"[warmly] Švec[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 1.75,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Švec",
+              "start": 0.682,
+              "end": 1.322
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Od rána je u ševce rušno. Lidé mu nosí k opravě jeden pár bot za druhým. Až budou hotové, chce je švec vrátit přesně v tom pořadí, v jakém je dostal.",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "02_tale_man.mp3",
+          "request": "{\"text\":\"Od rána je u ševce rušno. Lidé mu nosí k opravě jeden pár bot za druhým. Až budou hotové, chce je švec vrátit přesně v tom pořadí, v jakém je dostal.\",\"tts\":\"[cheerfully] Od rána je u ševce rušno. [warmly] Lidé mu nosí k opravě jeden pár bot za druhým. [curious] Až budou hotové, chce je švec vrátit přesně v tom pořadí, v jakém je dostal.[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 11.729,
+          "words": [
+            {
+              "word": "Od",
+              "start": 0.08,
+              "end": 0.24
+            },
+            {
+              "word": "rána",
+              "start": 0.36,
+              "end": 0.64
+            },
+            {
+              "word": "je",
+              "start": 0.72,
+              "end": 0.8
+            },
+            {
+              "word": "u",
+              "start": 0.84,
+              "end": 0.88
+            },
+            {
+              "word": "ševce",
+              "start": 0.96,
+              "end": 1.28
+            },
+            {
+              "word": "rušno.",
+              "start": 1.36,
+              "end": 1.76
+            },
+            {
+              "word": "Lidé",
+              "start": 2.387,
+              "end": 2.64
+            },
+            {
+              "word": "mu",
+              "start": 2.68,
+              "end": 2.72
+            },
+            {
+              "word": "nosí",
+              "start": 2.8,
+              "end": 3.04
+            },
+            {
+              "word": "k",
+              "start": 3.12,
+              "end": 3.16
+            },
+            {
+              "word": "opravě",
+              "start": 3.2,
+              "end": 3.68
+            },
+            {
+              "word": "jeden",
+              "start": 3.76,
+              "end": 4.16
+            },
+            {
+              "word": "pár",
+              "start": 4.2,
+              "end": 4.4
+            },
+            {
+              "word": "bot",
+              "start": 4.48,
+              "end": 4.64
+            },
+            {
+              "word": "za",
+              "start": 4.72,
+              "end": 4.8
+            },
+            {
+              "word": "druhým.",
+              "start": 4.84,
+              "end": 5.28
+            },
+            {
+              "word": "Až",
+              "start": 5.968,
+              "end": 6.04
+            },
+            {
+              "word": "budou",
+              "start": 6.08,
+              "end": 6.32
+            },
+            {
+              "word": "hotové,",
+              "start": 6.4,
+              "end": 6.96
+            },
+            {
+              "word": "chce",
+              "start": 7.36,
+              "end": 7.52
+            },
+            {
+              "word": "je",
+              "start": 7.6,
+              "end": 7.68
+            },
+            {
+              "word": "švec",
+              "start": 7.72,
+              "end": 7.92
+            },
+            {
+              "word": "vrátit",
+              "start": 8.0,
+              "end": 8.48
+            },
+            {
+              "word": "přesně",
+              "start": 8.56,
+              "end": 9.04
+            },
+            {
+              "word": "v",
+              "start": 9.12,
+              "end": 9.2
+            },
+            {
+              "word": "tom",
+              "start": 9.32,
+              "end": 9.44
+            },
+            {
+              "word": "pořadí,",
+              "start": 9.52,
+              "end": 10.0
+            },
+            {
+              "word": "v",
+              "start": 10.267,
+              "end": 10.293
+            },
+            {
+              "word": "jakém",
+              "start": 10.32,
+              "end": 10.64
+            },
+            {
+              "word": "je",
+              "start": 10.68,
+              "end": 10.72
+            },
+            {
+              "word": "dostal.",
+              "start": 10.8,
+              "end": 11.28
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "page": "advent_13",
+  "lines": [
+    {
+      "text": "Svíčka Radost",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "01_tale_woman.mp3",
+          "request": "{\"text\":\"Svíčka Radost\",\"tts\":\"[warmly] Svíčka Radost[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.56,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Svíčka",
+              "start": 0.842,
+              "end": 1.402
+            },
+            {
+              "word": "Radost",
+              "start": 1.482,
+              "end": 2.202
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dnes je svátek svaté Lucie a venku je dlouhá zimní noc. Doma už ale hoří třetí adventní svíčka, která se jmenuje Radost. V jejím světle si děti vykouzlily veselé stínové divadlo.",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "02_tale_woman.mp3",
+          "request": "{\"text\":\"Dnes je svátek svaté Lucie a venku je dlouhá zimní noc. Doma už ale hoří třetí adventní svíčka, která se jmenuje Radost. V jejím světle si děti vykouzlily veselé stínové divadlo.\",\"tts\":\"[warmly] Dnes je svátek svaté Lucie a venku je dlouhá zimní noc. [cheerfully] Doma už ale hoří třetí adventní svíčka, která se jmenuje Radost. [excited] V jejím světle si děti vykouzlily veselé stínové divadlo.[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 14.916,
+          "words": [
+            {
+              "word": "Dnes",
+              "start": 0.16,
+              "end": 0.56
+            },
+            {
+              "word": "je",
+              "start": 0.6,
+              "end": 0.64
+            },
+            {
+              "word": "svátek",
+              "start": 0.72,
+              "end": 1.12
+            },
+            {
+              "word": "svaté",
+              "start": 1.2,
+              "end": 1.6
+            },
+            {
+              "word": "Lucie",
+              "start": 1.76,
+              "end": 2.16
+            },
+            {
+              "word": "a",
+              "start": 2.56,
+              "end": 2.64
+            },
+            {
+              "word": "venku",
+              "start": 2.72,
+              "end": 3.04
+            },
+            {
+              "word": "je",
+              "start": 3.12,
+              "end": 3.2
+            },
+            {
+              "word": "dlouhá",
+              "start": 3.28,
+              "end": 4.0
+            },
+            {
+              "word": "zimní",
+              "start": 4.08,
+              "end": 4.48
+            },
+            {
+              "word": "noc.",
+              "start": 4.56,
+              "end": 4.96
+            },
+            {
+              "word": "Doma",
+              "start": 5.68,
+              "end": 5.92
+            },
+            {
+              "word": "už",
+              "start": 6.0,
+              "end": 6.16
+            },
+            {
+              "word": "ale",
+              "start": 6.24,
+              "end": 6.4
+            },
+            {
+              "word": "hoří",
+              "start": 6.48,
+              "end": 6.8
+            },
+            {
+              "word": "třetí",
+              "start": 6.84,
+              "end": 7.2
+            },
+            {
+              "word": "adventní",
+              "start": 7.28,
+              "end": 7.76
+            },
+            {
+              "word": "svíčka,",
+              "start": 7.84,
+              "end": 8.32
+            },
+            {
+              "word": "která",
+              "start": 8.64,
+              "end": 8.88
+            },
+            {
+              "word": "se",
+              "start": 8.96,
+              "end": 9.12
+            },
+            {
+              "word": "jmenuje",
+              "start": 9.16,
+              "end": 9.6
+            },
+            {
+              "word": "Radost.",
+              "start": 9.76,
+              "end": 10.32
+            },
+            {
+              "word": "V",
+              "start": 10.88,
+              "end": 10.92
+            },
+            {
+              "word": "jejím",
+              "start": 10.96,
+              "end": 11.2
+            },
+            {
+              "word": "světle",
+              "start": 11.36,
+              "end": 11.76
+            },
+            {
+              "word": "si",
+              "start": 11.84,
+              "end": 11.92
+            },
+            {
+              "word": "děti",
+              "start": 11.96,
+              "end": 12.24
+            },
+            {
+              "word": "vykouzlily",
+              "start": 12.32,
+              "end": 12.96
+            },
+            {
+              "word": "veselé",
+              "start": 13.08,
+              "end": 13.44
+            },
+            {
+              "word": "stínové",
+              "start": 13.52,
+              "end": 14.04
+            },
+            {
+              "word": "divadlo.",
+              "start": 14.08,
+              "end": 14.56
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

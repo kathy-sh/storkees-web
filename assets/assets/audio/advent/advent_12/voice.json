@@ -1,0 +1,142 @@
+{
+  "page": "advent_12",
+  "lines": [
+    {
+      "text": "Kominík",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "01_tale_man.mp3",
+          "request": "{\"text\":\"Kominík\",\"tts\":\"[warmly] Kominík[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.011,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Kominík",
+              "start": 0.602,
+              "end": 1.402
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Vesnici už zahalila tma, ale kominík má ještě práci. Opatrně kráčí po střechách a lucerna osvětluje jen malý kousek kolem něj.",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "02_tale_man.mp3",
+          "request": "{\"text\":\"Vesnici už zahalila tma, ale kominík má ještě práci. Opatrně kráčí po střechách a lucerna osvětluje jen malý kousek kolem něj.\",\"tts\":\"[mysteriously] Vesnici už zahalila tma, ale kominík má ještě práci. [curious] Opatrně kráčí po střechách a lucerna osvětluje jen malý kousek kolem něj.[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 11.729,
+          "words": [
+            {
+              "word": "Vesnici",
+              "start": 0.16,
+              "end": 0.8
+            },
+            {
+              "word": "už",
+              "start": 0.88,
+              "end": 1.04
+            },
+            {
+              "word": "zahalila",
+              "start": 1.08,
+              "end": 1.6
+            },
+            {
+              "word": "tma,",
+              "start": 1.68,
+              "end": 2.0
+            },
+            {
+              "word": "ale",
+              "start": 2.72,
+              "end": 2.88
+            },
+            {
+              "word": "kominík",
+              "start": 2.96,
+              "end": 3.64
+            },
+            {
+              "word": "má",
+              "start": 3.68,
+              "end": 3.92
+            },
+            {
+              "word": "ještě",
+              "start": 4.0,
+              "end": 4.32
+            },
+            {
+              "word": "práci.",
+              "start": 4.4,
+              "end": 4.8
+            },
+            {
+              "word": "Opatrně",
+              "start": 5.6,
+              "end": 6.16
+            },
+            {
+              "word": "kráčí",
+              "start": 6.24,
+              "end": 6.56
+            },
+            {
+              "word": "po",
+              "start": 6.64,
+              "end": 6.72
+            },
+            {
+              "word": "střechách",
+              "start": 6.8,
+              "end": 7.52
+            },
+            {
+              "word": "a",
+              "start": 7.84,
+              "end": 7.92
+            },
+            {
+              "word": "lucerna",
+              "start": 8.0,
+              "end": 8.56
+            },
+            {
+              "word": "osvětluje",
+              "start": 8.64,
+              "end": 9.28
+            },
+            {
+              "word": "jen",
+              "start": 9.36,
+              "end": 9.6
+            },
+            {
+              "word": "malý",
+              "start": 9.68,
+              "end": 10.0
+            },
+            {
+              "word": "kousek",
+              "start": 10.08,
+              "end": 10.56
+            },
+            {
+              "word": "kolem",
+              "start": 10.64,
+              "end": 10.88
+            },
+            {
+              "word": "něj.",
+              "start": 10.96,
+              "end": 11.36
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

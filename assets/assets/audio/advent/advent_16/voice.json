@@ -1,0 +1,152 @@
+{
+  "page": "advent_16",
+  "lines": [
+    {
+      "text": "Rybář",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "01_tale_man.mp3",
+          "request": "{\"text\":\"Rybář\",\"tts\":\"[warmly] Rybář[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.247,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Rybář",
+              "start": 0.842,
+              "end": 1.562
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Pod ledem zamrzlého rybníka tiše proplouvají ryby. Rybář mezi nimi hledá vzácného kapra. Je to ten, kterému se na těle třpytí zlatá šupina.",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "02_tale_man.mp3",
+          "request": "{\"text\":\"Pod ledem zamrzlého rybníka tiše proplouvají ryby. Rybář mezi nimi hledá vzácného kapra. Je to ten, kterému se na těle třpytí zlatá šupina.\",\"tts\":\"[mysteriously] Pod ledem zamrzlého rybníka tiše proplouvají ryby. [curious] Rybář mezi nimi hledá vzácného kapra. [excited] Je to ten, kterému se na těle třpytí zlatá šupina.[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 12.278,
+          "words": [
+            {
+              "word": "Pod",
+              "start": 0.08,
+              "end": 0.32
+            },
+            {
+              "word": "ledem",
+              "start": 0.4,
+              "end": 0.72
+            },
+            {
+              "word": "zamrzlého",
+              "start": 0.76,
+              "end": 1.44
+            },
+            {
+              "word": "rybníka",
+              "start": 1.52,
+              "end": 2.08
+            },
+            {
+              "word": "tiše",
+              "start": 2.48,
+              "end": 2.96
+            },
+            {
+              "word": "proplouvají",
+              "start": 3.04,
+              "end": 3.84
+            },
+            {
+              "word": "ryby.",
+              "start": 3.92,
+              "end": 4.24
+            },
+            {
+              "word": "Rybář",
+              "start": 5.2,
+              "end": 5.68
+            },
+            {
+              "word": "mezi",
+              "start": 5.76,
+              "end": 5.92
+            },
+            {
+              "word": "nimi",
+              "start": 6.0,
+              "end": 6.24
+            },
+            {
+              "word": "hledá",
+              "start": 6.32,
+              "end": 6.64
+            },
+            {
+              "word": "vzácného",
+              "start": 6.68,
+              "end": 7.28
+            },
+            {
+              "word": "kapra.",
+              "start": 7.44,
+              "end": 7.84
+            },
+            {
+              "word": "Je",
+              "start": 8.56,
+              "end": 8.64
+            },
+            {
+              "word": "to",
+              "start": 8.72,
+              "end": 8.8
+            },
+            {
+              "word": "ten,",
+              "start": 8.88,
+              "end": 9.12
+            },
+            {
+              "word": "kterému",
+              "start": 9.44,
+              "end": 9.84
+            },
+            {
+              "word": "se",
+              "start": 9.92,
+              "end": 10.0
+            },
+            {
+              "word": "na",
+              "start": 10.08,
+              "end": 10.16
+            },
+            {
+              "word": "těle",
+              "start": 10.2,
+              "end": 10.4
+            },
+            {
+              "word": "třpytí",
+              "start": 10.44,
+              "end": 10.88
+            },
+            {
+              "word": "zlatá",
+              "start": 10.96,
+              "end": 11.36
+            },
+            {
+              "word": "šupina.",
+              "start": 11.44,
+              "end": 11.92
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

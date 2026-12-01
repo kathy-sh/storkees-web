@@ -1,0 +1,172 @@
+{
+  "page": "advent_22",
+  "lines": [
+    {
+      "text": "Tři králové",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "01_tale_man.mp3",
+          "request": "{\"text\":\"Tři králové\",\"tts\":\"[warmly] Tři králové[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.168,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Tři",
+              "start": 0.602,
+              "end": 0.842
+            },
+            {
+              "word": "králové",
+              "start": 0.922,
+              "end": 1.722
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Na noční obloze září spousta hvězd. Tři králové mezi nimi hledají tu pravou, která jim ukáže cestu do Betléma. Hvězdářský kotouč jim napoví, kterou mají následovat.",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "02_tale_man.mp3",
+          "request": "{\"text\":\"Na noční obloze září spousta hvězd. Tři králové mezi nimi hledají tu pravou, která jim ukáže cestu do Betléma. Hvězdářský kotouč jim napoví, kterou mají následovat.\",\"tts\":\"[mysteriously] Na noční obloze září spousta hvězd. [curious] Tři králové mezi nimi hledají tu pravou, která jim ukáže cestu do Betléma. [warmly] Hvězdářský kotouč jim napoví, kterou mají následovat.[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 13.558,
+          "words": [
+            {
+              "word": "Na",
+              "start": 0.16,
+              "end": 0.24
+            },
+            {
+              "word": "noční",
+              "start": 0.32,
+              "end": 0.72
+            },
+            {
+              "word": "obloze",
+              "start": 0.88,
+              "end": 1.36
+            },
+            {
+              "word": "září",
+              "start": 1.44,
+              "end": 1.92
+            },
+            {
+              "word": "spousta",
+              "start": 2.0,
+              "end": 2.56
+            },
+            {
+              "word": "hvězd.",
+              "start": 2.64,
+              "end": 3.2
+            },
+            {
+              "word": "Tři",
+              "start": 4.053,
+              "end": 4.16
+            },
+            {
+              "word": "králové",
+              "start": 4.24,
+              "end": 4.8
+            },
+            {
+              "word": "mezi",
+              "start": 4.88,
+              "end": 5.12
+            },
+            {
+              "word": "nimi",
+              "start": 5.2,
+              "end": 5.44
+            },
+            {
+              "word": "hledají",
+              "start": 5.52,
+              "end": 6.0
+            },
+            {
+              "word": "tu",
+              "start": 6.08,
+              "end": 6.16
+            },
+            {
+              "word": "pravou,",
+              "start": 6.24,
+              "end": 6.64
+            },
+            {
+              "word": "která",
+              "start": 7.0,
+              "end": 7.28
+            },
+            {
+              "word": "jim",
+              "start": 7.32,
+              "end": 7.52
+            },
+            {
+              "word": "ukáže",
+              "start": 7.64,
+              "end": 8.0
+            },
+            {
+              "word": "cestu",
+              "start": 8.08,
+              "end": 8.4
+            },
+            {
+              "word": "do",
+              "start": 8.48,
+              "end": 8.56
+            },
+            {
+              "word": "Betléma.",
+              "start": 8.68,
+              "end": 9.12
+            },
+            {
+              "word": "Hvězdářský",
+              "start": 9.827,
+              "end": 10.48
+            },
+            {
+              "word": "kotouč",
+              "start": 10.56,
+              "end": 10.96
+            },
+            {
+              "word": "jim",
+              "start": 11.0,
+              "end": 11.12
+            },
+            {
+              "word": "napoví,",
+              "start": 11.24,
+              "end": 11.6
+            },
+            {
+              "word": "kterou",
+              "start": 11.84,
+              "end": 12.24
+            },
+            {
+              "word": "mají",
+              "start": 12.32,
+              "end": 12.48
+            },
+            {
+              "word": "následovat.",
+              "start": 12.56,
+              "end": 13.28
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "page": "advent_08",
+  "lines": [
+    {
+      "text": "Ponocný",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "01_tale_man.mp3",
+          "request": "{\"text\":\"Ponocný\",\"tts\":\"[warmly] Ponocný[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.168,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Ponocný",
+              "start": 0.602,
+              "end": 1.402
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Ve vesnici se pomalu stmívá. Ponocný se s lucernou vydává rozsvítit světýlka v oknech. Aby na žádné nezapomněl, vyryl si správné pořadí do dřeva.",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "02_tale_man.mp3",
+          "request": "{\"text\":\"Ve vesnici se pomalu stmívá. Ponocný se s lucernou vydává rozsvítit světýlka v oknech. Aby na žádné nezapomněl, vyryl si správné pořadí do dřeva.\",\"tts\":\"[mysteriously] Ve vesnici se pomalu stmívá. [warmly] Ponocný se s lucernou vydává rozsvítit světýlka v oknech. [curious] Aby na žádné nezapomněl, vyryl si správné pořadí do dřeva.[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 12.121,
+          "words": [
+            {
+              "word": "Ve",
+              "start": 0.16,
+              "end": 0.24
+            },
+            {
+              "word": "vesnici",
+              "start": 0.36,
+              "end": 0.88
+            },
+            {
+              "word": "se",
+              "start": 0.96,
+              "end": 1.2
+            },
+            {
+              "word": "pomalu",
+              "start": 1.24,
+              "end": 1.6
+            },
+            {
+              "word": "stmívá.",
+              "start": 1.68,
+              "end": 2.4
+            },
+            {
+              "word": "Ponocný",
+              "start": 3.12,
+              "end": 3.68
+            },
+            {
+              "word": "se",
+              "start": 3.76,
+              "end": 3.84
+            },
+            {
+              "word": "s",
+              "start": 3.92,
+              "end": 3.96
+            },
+            {
+              "word": "lucernou",
+              "start": 4.0,
+              "end": 4.56
+            },
+            {
+              "word": "vydává",
+              "start": 4.64,
+              "end": 5.12
+            },
+            {
+              "word": "rozsvítit",
+              "start": 5.2,
+              "end": 5.76
+            },
+            {
+              "word": "světýlka",
+              "start": 5.84,
+              "end": 6.32
+            },
+            {
+              "word": "v",
+              "start": 6.4,
+              "end": 6.48
+            },
+            {
+              "word": "oknech.",
+              "start": 6.56,
+              "end": 6.96
+            },
+            {
+              "word": "Aby",
+              "start": 7.6,
+              "end": 7.76
+            },
+            {
+              "word": "na",
+              "start": 7.84,
+              "end": 7.92
+            },
+            {
+              "word": "žádné",
+              "start": 8.0,
+              "end": 8.32
+            },
+            {
+              "word": "nezapomněl,",
+              "start": 8.44,
+              "end": 9.12
+            },
+            {
+              "word": "vyryl",
+              "start": 9.52,
+              "end": 9.76
+            },
+            {
+              "word": "si",
+              "start": 9.84,
+              "end": 10.0
+            },
+            {
+              "word": "správné",
+              "start": 10.12,
+              "end": 10.64
+            },
+            {
+              "word": "pořadí",
+              "start": 10.72,
+              "end": 11.12
+            },
+            {
+              "word": "do",
+              "start": 11.2,
+              "end": 11.28
+            },
+            {
+              "word": "dřeva.",
+              "start": 11.32,
+              "end": 11.68
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

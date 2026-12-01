@@ -1,0 +1,190 @@
+{
+  "page": "advent_07",
+  "lines": [
+    {
+      "text": "Mlynář",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "01_tale_woman.mp3",
+          "request": "{\"text\":\"Mlynář\",\"tts\":\"[warmly] Mlynář[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.011,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Mlynář",
+              "start": 0.762,
+              "end": 1.482
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "U mlýna je dnes nezvyklé ticho. Potok zamrzl a mlýnské kolo se ani nehne.",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "02_tale_woman.mp3",
+          "request": "{\"text\":\"U mlýna je dnes nezvyklé ticho. Potok zamrzl a mlýnské kolo se ani nehne.\",\"tts\":\"[mysteriously] U mlýna je dnes nezvyklé ticho. [concerned] Potok zamrzl a mlýnské kolo se ani nehne.[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 7.158,
+          "words": [
+            {
+              "word": "U",
+              "start": 0.08,
+              "end": 0.16
+            },
+            {
+              "word": "mlýna",
+              "start": 0.24,
+              "end": 0.64
+            },
+            {
+              "word": "je",
+              "start": 0.72,
+              "end": 0.8
+            },
+            {
+              "word": "dnes",
+              "start": 0.84,
+              "end": 1.2
+            },
+            {
+              "word": "nezvyklé",
+              "start": 1.28,
+              "end": 1.92
+            },
+            {
+              "word": "ticho.",
+              "start": 2.0,
+              "end": 2.48
+            },
+            {
+              "word": "Potok",
+              "start": 3.326,
+              "end": 3.44
+            },
+            {
+              "word": "zamrzl",
+              "start": 3.52,
+              "end": 4.08
+            },
+            {
+              "word": "a",
+              "start": 4.48,
+              "end": 4.56
+            },
+            {
+              "word": "mlýnské",
+              "start": 4.64,
+              "end": 5.12
+            },
+            {
+              "word": "kolo",
+              "start": 5.2,
+              "end": 5.44
+            },
+            {
+              "word": "se",
+              "start": 5.56,
+              "end": 5.68
+            },
+            {
+              "word": "ani",
+              "start": 5.8,
+              "end": 5.92
+            },
+            {
+              "word": "nehne.",
+              "start": 6.0,
+              "end": 6.48
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Kudy se má voda vydat, aby kolo znovu roztočila a vesnice zůstala v suchu?",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "03_tale_woman.mp3",
+          "request": "{\"text\":\"Kudy se má voda vydat, aby kolo znovu roztočila a vesnice zůstala v suchu?\",\"tts\":\"[curious] Kudy se má voda vydat, aby kolo znovu roztočila a vesnice zůstala v suchu?[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 5.486,
+          "words": [
+            {
+              "word": "Kudy",
+              "start": 0.064,
+              "end": 0.32
+            },
+            {
+              "word": "se",
+              "start": 0.4,
+              "end": 0.48
+            },
+            {
+              "word": "má",
+              "start": 0.52,
+              "end": 0.64
+            },
+            {
+              "word": "voda",
+              "start": 0.72,
+              "end": 0.96
+            },
+            {
+              "word": "vydat,",
+              "start": 1.04,
+              "end": 1.44
+            },
+            {
+              "word": "aby",
+              "start": 1.6,
+              "end": 1.84
+            },
+            {
+              "word": "kolo",
+              "start": 1.92,
+              "end": 2.08
+            },
+            {
+              "word": "znovu",
+              "start": 2.16,
+              "end": 2.4
+            },
+            {
+              "word": "roztočila",
+              "start": 2.52,
+              "end": 3.12
+            },
+            {
+              "word": "a",
+              "start": 3.44,
+              "end": 3.52
+            },
+            {
+              "word": "vesnice",
+              "start": 3.6,
+              "end": 4.08
+            },
+            {
+              "word": "zůstala",
+              "start": 4.12,
+              "end": 4.48
+            },
+            {
+              "word": "v",
+              "start": 4.56,
+              "end": 4.64
+            },
+            {
+              "word": "suchu?",
+              "start": 4.8,
+              "end": 5.04
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
