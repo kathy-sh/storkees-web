@@ -1,0 +1,172 @@
+{
+  "page": "advent_03",
+  "lines": [
+    {
+      "text": "Pekař",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "01_tale_woman.mp3",
+          "request": "{\"text\":\"Pekař\",\"tts\":\"[warmly] Pekař[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 1.933,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Pekař",
+              "start": 0.602,
+              "end": 1.322
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Z pekárny se až na náves line vůně čerstvých perníčků. Pekař je právě vytáhl z pece, ale aby byly opravdu sváteční, chybí jim už jen špetka kouzla.",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "02_tale_woman.mp3",
+          "request": "{\"text\":\"Z pekárny se až na náves line vůně čerstvých perníčků. Pekař je právě vytáhl z pece, ale aby byly opravdu sváteční, chybí jim už jen špetka kouzla.\",\"tts\":\"[warmly] Z pekárny se až na náves line vůně čerstvých perníčků. [cheerfully] Pekař je právě vytáhl z pece, ale aby byly opravdu sváteční, [mysteriously] chybí jim už jen špetka kouzla.[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 13.087,
+          "words": [
+            {
+              "word": "Z",
+              "start": 0.16,
+              "end": 0.24
+            },
+            {
+              "word": "pekárny",
+              "start": 0.32,
+              "end": 0.88
+            },
+            {
+              "word": "se",
+              "start": 0.96,
+              "end": 1.04
+            },
+            {
+              "word": "až",
+              "start": 1.08,
+              "end": 1.28
+            },
+            {
+              "word": "na",
+              "start": 1.36,
+              "end": 1.44
+            },
+            {
+              "word": "náves",
+              "start": 1.48,
+              "end": 1.92
+            },
+            {
+              "word": "line",
+              "start": 2.08,
+              "end": 2.24
+            },
+            {
+              "word": "vůně",
+              "start": 2.32,
+              "end": 2.72
+            },
+            {
+              "word": "čerstvých",
+              "start": 2.88,
+              "end": 3.44
+            },
+            {
+              "word": "perníčků.",
+              "start": 3.52,
+              "end": 4.32
+            },
+            {
+              "word": "Pekař",
+              "start": 4.96,
+              "end": 5.28
+            },
+            {
+              "word": "je",
+              "start": 5.36,
+              "end": 5.44
+            },
+            {
+              "word": "právě",
+              "start": 5.52,
+              "end": 5.84
+            },
+            {
+              "word": "vytáhl",
+              "start": 5.92,
+              "end": 6.32
+            },
+            {
+              "word": "z",
+              "start": 6.36,
+              "end": 6.4
+            },
+            {
+              "word": "pece,",
+              "start": 6.48,
+              "end": 6.8
+            },
+            {
+              "word": "ale",
+              "start": 7.28,
+              "end": 7.52
+            },
+            {
+              "word": "aby",
+              "start": 7.6,
+              "end": 7.76
+            },
+            {
+              "word": "byly",
+              "start": 7.84,
+              "end": 8.16
+            },
+            {
+              "word": "opravdu",
+              "start": 8.28,
+              "end": 8.72
+            },
+            {
+              "word": "sváteční,",
+              "start": 8.8,
+              "end": 9.6
+            },
+            {
+              "word": "chybí",
+              "start": 10.16,
+              "end": 10.56
+            },
+            {
+              "word": "jim",
+              "start": 10.6,
+              "end": 10.8
+            },
+            {
+              "word": "už",
+              "start": 10.84,
+              "end": 11.04
+            },
+            {
+              "word": "jen",
+              "start": 11.16,
+              "end": 11.28
+            },
+            {
+              "word": "špetka",
+              "start": 11.36,
+              "end": 12.0
+            },
+            {
+              "word": "kouzla.",
+              "start": 12.08,
+              "end": 12.72
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

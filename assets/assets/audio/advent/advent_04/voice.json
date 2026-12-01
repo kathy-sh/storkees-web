@@ -1,0 +1,147 @@
+{
+  "page": "advent_04",
+  "lines": [
+    {
+      "text": "Kovář",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "01_tale_man.mp3",
+          "request": "{\"text\":\"Kovář\",\"tts\":\"[warmly] Kovář[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 1.672,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Kovář",
+              "start": 0.602,
+              "end": 1.322
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "V kovárně to syčí a jiskří. Kovář chystá novou podkovu pro koníka, který už netrpělivě přešlapuje. Ještě pár úderů a bude hotová!",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "02_tale_man.mp3",
+          "request": "{\"text\":\"V kovárně to syčí a jiskří. Kovář chystá novou podkovu pro koníka, který už netrpělivě přešlapuje. Ještě pár úderů a bude hotová!\",\"tts\":\"[excited] V kovárně to syčí a jiskří. [warmly] Kovář chystá novou podkovu pro koníka, který už netrpělivě přešlapuje. [cheerfully] Ještě pár úderů a bude hotová![short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 11.233,
+          "words": [
+            {
+              "word": "V",
+              "start": 0.08,
+              "end": 0.12
+            },
+            {
+              "word": "kovárně",
+              "start": 0.16,
+              "end": 0.72
+            },
+            {
+              "word": "to",
+              "start": 0.84,
+              "end": 0.96
+            },
+            {
+              "word": "syčí",
+              "start": 1.04,
+              "end": 1.52
+            },
+            {
+              "word": "a",
+              "start": 1.68,
+              "end": 1.76
+            },
+            {
+              "word": "jiskří.",
+              "start": 1.84,
+              "end": 2.48
+            },
+            {
+              "word": "Kovář",
+              "start": 3.107,
+              "end": 3.44
+            },
+            {
+              "word": "chystá",
+              "start": 3.48,
+              "end": 3.84
+            },
+            {
+              "word": "novou",
+              "start": 4.0,
+              "end": 4.32
+            },
+            {
+              "word": "podkovu",
+              "start": 4.4,
+              "end": 4.72
+            },
+            {
+              "word": "pro",
+              "start": 4.8,
+              "end": 4.88
+            },
+            {
+              "word": "koníka,",
+              "start": 4.96,
+              "end": 5.44
+            },
+            {
+              "word": "který",
+              "start": 5.72,
+              "end": 6.0
+            },
+            {
+              "word": "už",
+              "start": 6.08,
+              "end": 6.32
+            },
+            {
+              "word": "netrpělivě",
+              "start": 6.44,
+              "end": 7.2
+            },
+            {
+              "word": "přešlapuje.",
+              "start": 7.227,
+              "end": 7.84
+            },
+            {
+              "word": "Ještě",
+              "start": 8.48,
+              "end": 8.72
+            },
+            {
+              "word": "pár",
+              "start": 8.8,
+              "end": 8.96
+            },
+            {
+              "word": "úderů",
+              "start": 9.04,
+              "end": 9.52
+            },
+            {
+              "word": "a",
+              "start": 9.76,
+              "end": 9.84
+            },
+            {
+              "word": "bude",
+              "start": 10.0,
+              "end": 10.24
+            },
+            {
+              "word": "hotová!",
+              "start": 10.36,
+              "end": 10.8
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
