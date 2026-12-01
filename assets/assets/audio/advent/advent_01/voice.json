@@ -1,0 +1,165 @@
+{
+  "page": "advent_01",
+  "lines": [
+    {
+      "text": "Svíčka Naděje",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "01_tale_woman.mp3",
+          "request": "{\"text\":\"Svíčka Naděje\",\"tts\":\"[warmly] Svíčka Naděje[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.795,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Svíčka",
+              "start": 0.922,
+              "end": 1.562
+            },
+            {
+              "word": "Naděje",
+              "start": 1.642,
+              "end": 2.202
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "První adventní svíčka se jmenuje Naděje. S jejím plamínkem začíná kouzelné čekání na Vánoce.",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "02_tale_woman.mp3",
+          "request": "{\"text\":\"První adventní svíčka se jmenuje Naděje. S jejím plamínkem začíná kouzelné čekání na Vánoce.\",\"tts\":\"[warmly] První adventní svíčka se jmenuje Naděje. [excited] S jejím plamínkem začíná kouzelné čekání na Vánoce.[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 8.438,
+          "words": [
+            {
+              "word": "První",
+              "start": 0.08,
+              "end": 0.48
+            },
+            {
+              "word": "adventní",
+              "start": 0.56,
+              "end": 1.12
+            },
+            {
+              "word": "svíčka",
+              "start": 1.2,
+              "end": 1.76
+            },
+            {
+              "word": "se",
+              "start": 1.84,
+              "end": 2.0
+            },
+            {
+              "word": "jmenuje",
+              "start": 2.04,
+              "end": 2.48
+            },
+            {
+              "word": "Naděje.",
+              "start": 2.64,
+              "end": 3.2
+            },
+            {
+              "word": "S",
+              "start": 3.84,
+              "end": 3.88
+            },
+            {
+              "word": "jejím",
+              "start": 3.92,
+              "end": 4.16
+            },
+            {
+              "word": "plamínkem",
+              "start": 4.32,
+              "end": 4.96
+            },
+            {
+              "word": "začíná",
+              "start": 5.04,
+              "end": 5.6
+            },
+            {
+              "word": "kouzelné",
+              "start": 5.68,
+              "end": 6.32
+            },
+            {
+              "word": "čekání",
+              "start": 6.36,
+              "end": 6.88
+            },
+            {
+              "word": "na",
+              "start": 6.96,
+              "end": 7.04
+            },
+            {
+              "word": "Vánoce.",
+              "start": 7.12,
+              "end": 7.68
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Na co se v tomto čase nejvíc těšíš?",
+      "recordings": [
+        {
+          "voice": "tale_woman",
+          "file": "03_tale_woman.mp3",
+          "request": "{\"text\":\"Na co se v tomto čase nejvíc těšíš?\",\"tts\":\"[curious] Na co se v tomto čase nejvíc těšíš?[short pause]\",\"voiceId\":\"PnjPpNMggfoPNPmsLPGo\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 3.553,
+          "words": [
+            {
+              "word": "Na",
+              "start": 0.16,
+              "end": 0.24
+            },
+            {
+              "word": "co",
+              "start": 0.32,
+              "end": 0.4
+            },
+            {
+              "word": "se",
+              "start": 0.48,
+              "end": 0.56
+            },
+            {
+              "word": "v",
+              "start": 0.6,
+              "end": 0.64
+            },
+            {
+              "word": "tomto",
+              "start": 0.72,
+              "end": 0.96
+            },
+            {
+              "word": "čase",
+              "start": 1.04,
+              "end": 1.36
+            },
+            {
+              "word": "nejvíc",
+              "start": 1.44,
+              "end": 1.92
+            },
+            {
+              "word": "těšíš?",
+              "start": 1.96,
+              "end": 2.56
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

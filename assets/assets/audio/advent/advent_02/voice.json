@@ -1,0 +1,170 @@
+{
+  "page": "advent_02",
+  "lines": [
+    {
+      "text": "Pastýř",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "01_tale_man.mp3",
+          "request": "{\"text\":\"Pastýř\",\"tts\":\"[warmly] Pastýř[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 2.168,
+          "leadingSilence": 0.522,
+          "words": [
+            {
+              "word": "Pastýř",
+              "start": 0.602,
+              "end": 1.402
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Pastýř hlídá své ovečky i za té nejchladnější zimní noci. Jedna se však zatoulala do sněhových závějí.",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "02_tale_man.mp3",
+          "request": "{\"text\":\"Pastýř hlídá své ovečky i za té nejchladnější zimní noci. Jedna se však zatoulala do sněhových závějí.\",\"tts\":\"[warmly] Pastýř hlídá své ovečky i za té nejchladnější zimní noci. [concerned] Jedna se však zatoulala do sněhových závějí.[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 8.516,
+          "words": [
+            {
+              "word": "Pastýř",
+              "start": 0.08,
+              "end": 0.56
+            },
+            {
+              "word": "hlídá",
+              "start": 0.64,
+              "end": 1.04
+            },
+            {
+              "word": "své",
+              "start": 1.12,
+              "end": 1.36
+            },
+            {
+              "word": "ovečky",
+              "start": 1.48,
+              "end": 1.92
+            },
+            {
+              "word": "i",
+              "start": 1.96,
+              "end": 2.0
+            },
+            {
+              "word": "za",
+              "start": 2.08,
+              "end": 2.16
+            },
+            {
+              "word": "té",
+              "start": 2.32,
+              "end": 2.48
+            },
+            {
+              "word": "nejchladnější",
+              "start": 2.6,
+              "end": 3.44
+            },
+            {
+              "word": "zimní",
+              "start": 3.52,
+              "end": 3.84
+            },
+            {
+              "word": "noci.",
+              "start": 3.92,
+              "end": 4.32
+            },
+            {
+              "word": "Jedna",
+              "start": 5.109,
+              "end": 5.28
+            },
+            {
+              "word": "se",
+              "start": 5.36,
+              "end": 5.44
+            },
+            {
+              "word": "však",
+              "start": 5.52,
+              "end": 5.76
+            },
+            {
+              "word": "zatoulala",
+              "start": 5.8,
+              "end": 6.32
+            },
+            {
+              "word": "do",
+              "start": 6.4,
+              "end": 6.48
+            },
+            {
+              "word": "sněhových",
+              "start": 6.56,
+              "end": 7.04
+            },
+            {
+              "word": "závějí.",
+              "start": 7.12,
+              "end": 7.68
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Jak jí pastýř pomůže najít cestu zpátky?",
+      "recordings": [
+        {
+          "voice": "tale_man",
+          "file": "03_tale_man.mp3",
+          "request": "{\"text\":\"Jak jí pastýř pomůže najít cestu zpátky?\",\"tts\":\"[curious] Jak jí pastýř pomůže najít cestu zpátky?[short pause]\",\"voiceId\":\"oJqrrHDMj4FDtNEyB869\",\"modelId\":\"eleven_v4\",\"voiceSettings\":{\"stability\":0.35,\"similarity_boost\":0.75},\"outputFormat\":\"mp3_44100_128\"}",
+          "duration": 3.631,
+          "words": [
+            {
+              "word": "Jak",
+              "start": 0.16,
+              "end": 0.32
+            },
+            {
+              "word": "jí",
+              "start": 0.36,
+              "end": 0.48
+            },
+            {
+              "word": "pastýř",
+              "start": 0.56,
+              "end": 1.12
+            },
+            {
+              "word": "pomůže",
+              "start": 1.2,
+              "end": 1.6
+            },
+            {
+              "word": "najít",
+              "start": 1.64,
+              "end": 2.0
+            },
+            {
+              "word": "cestu",
+              "start": 2.12,
+              "end": 2.32
+            },
+            {
+              "word": "zpátky?",
+              "start": 2.4,
+              "end": 2.96
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
