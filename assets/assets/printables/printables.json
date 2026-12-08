@@ -1,0 +1,90 @@
+{
+  "_note": "Odměny k vytištění (Kateřina 3. 12. 2026): pracovní listy (poslední list je řešení pro rodiče) a 4 omalovánky ke každému dohranému příběhu, Figma sekce 3017:2365. sample: true = jen ukázka, je jen ve vývojovém sestavení. Soubory vyrábí flutter test tool/printables/make_printables_test.dart.",
+  "stories": [
+    {
+      "story": "forest_rangers",
+      "worksheets": {
+        "pdf": "assets/printables/forest_rangers/pracovni_listy.pdf",
+        "pages": [
+          "assets/printables/forest_rangers/list_1.webp",
+          "assets/printables/forest_rangers/list_2.webp",
+          "assets/printables/forest_rangers/list_3.webp",
+          "assets/printables/forest_rangers/list_4.webp",
+          "assets/printables/forest_rangers/list_5.webp",
+          "assets/printables/forest_rangers/list_6.webp"
+        ],
+        "solutions": true
+      },
+      "coloring": [
+        {
+          "title": "Klubovna ve staré vrbě",
+          "pdf": "assets/printables/forest_rangers/omalovanka_1.pdf",
+          "page": "assets/printables/forest_rangers/omalovanka_1.webp",
+          "preview": "assets/printables/forest_rangers/omalovanka_1_ctverec.webp"
+        },
+        {
+          "title": "Veverka u dubu",
+          "pdf": "assets/printables/forest_rangers/omalovanka_2.pdf",
+          "page": "assets/printables/forest_rangers/omalovanka_2.webp",
+          "preview": "assets/printables/forest_rangers/omalovanka_2_ctverec.webp"
+        },
+        {
+          "title": "Truhla u vodopádu",
+          "pdf": "assets/printables/forest_rangers/omalovanka_3.pdf",
+          "page": "assets/printables/forest_rangers/omalovanka_3.webp",
+          "preview": "assets/printables/forest_rangers/omalovanka_3_ctverec.webp"
+        },
+        {
+          "title": "Bubliny ze svitku",
+          "pdf": "assets/printables/forest_rangers/omalovanka_4.pdf",
+          "page": "assets/printables/forest_rangers/omalovanka_4.webp",
+          "preview": "assets/printables/forest_rangers/omalovanka_4_ctverec.webp"
+        }
+      ],
+      "coloringAll": "assets/printables/forest_rangers/omalovanky.pdf"
+    },
+    {
+      "story": "bohous",
+      "sample": true,
+      "worksheets": {
+        "pdf": "assets/printables/bohous/pracovni_listy.pdf",
+        "pages": [
+          "assets/printables/bohous/list_1.webp",
+          "assets/printables/bohous/list_2.webp",
+          "assets/printables/bohous/list_3.webp",
+          "assets/printables/bohous/list_4.webp",
+          "assets/printables/bohous/list_5.webp",
+          "assets/printables/bohous/list_6.webp"
+        ],
+        "solutions": true
+      },
+      "coloring": [
+        {
+          "title": "Na půdě u bedny",
+          "pdf": "assets/printables/bohous/omalovanka_1.pdf",
+          "page": "assets/printables/bohous/omalovanka_1.webp",
+          "preview": "assets/printables/bohous/omalovanka_1_ctverec.webp"
+        },
+        {
+          "title": "Honička na dvorku",
+          "pdf": "assets/printables/bohous/omalovanka_2.pdf",
+          "page": "assets/printables/bohous/omalovanka_2.webp",
+          "preview": "assets/printables/bohous/omalovanka_2_ctverec.webp"
+        },
+        {
+          "title": "Ferda v bažině",
+          "pdf": "assets/printables/bohous/omalovanka_3.pdf",
+          "page": "assets/printables/bohous/omalovanka_3.webp",
+          "preview": "assets/printables/bohous/omalovanka_3_ctverec.webp"
+        },
+        {
+          "title": "Pod velkou jabloní",
+          "pdf": "assets/printables/bohous/omalovanka_4.pdf",
+          "page": "assets/printables/bohous/omalovanka_4.webp",
+          "preview": "assets/printables/bohous/omalovanka_4_ctverec.webp"
+        }
+      ],
+      "coloringAll": "assets/printables/bohous/omalovanky.pdf"
+    }
+  ]
+}

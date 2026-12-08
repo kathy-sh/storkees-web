@@ -138,6 +138,17 @@
       }).observe(document.head, { childList: true });
     })();
 
+    // Downloads a printable PDF of the app (an asset at [url]) as [name]
+    // (lib/printables/printable_download_web.dart).
+    window.storkeesDownload = function (url, name) {
+      var link = document.createElement('a');
+      link.href = url;
+      link.download = name;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+    };
+
     // Safe area in CSS pixels as [top, right, bottom, left], read by the
     // app (lib/widgets/web_safe_area_reader_web.dart).
     window.storkeesSafeArea = function () {
